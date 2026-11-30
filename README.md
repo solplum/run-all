@@ -1,4 +1,4 @@
-# Run-All · 全流程测试
+# Run-All · 全流程测试 (`lzl-run-all`)
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 ![Gates](https://img.shields.io/badge/gates-3_doors-blue)
@@ -45,8 +45,8 @@
 
 ```bash
 # 1. 安装：拷进你的 agent skills 目录
-cp -R run-all ~/.claude/skills/run-all     # Claude Code / ZCode
-cp -R run-all ~/.codex/skills/run-all      # Codex
+cp -R run-all ~/.claude/skills/lzl-run-all     # Claude Code / ZCode
+cp -R run-all ~/.codex/skills/lzl-run-all      # Codex
 
 # 2. 零依赖试跑 demo（零 LLM、零外网，2 分钟体验执行器全链）
 uv run python <skill>/templates/demo_server.py --port 8765
